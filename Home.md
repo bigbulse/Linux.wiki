@@ -1,6 +1,7 @@
 Welcome to Blaise Notter's LINUX Tech Journal!
 
 Please refer to the table of contents on the right ---->
+
 Quick reference: [Navigating Linux](https://github.com/bigbulse/Linux/wiki/Navigating-Linux) 
 
 
