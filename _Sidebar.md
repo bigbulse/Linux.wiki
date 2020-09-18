@@ -1,1 +1,1 @@
-Yes
+Remember to use "--help" after any command you are unsure how to use
