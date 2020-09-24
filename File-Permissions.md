@@ -26,7 +26,7 @@ These are broken up into three groups, listed in this order, `user` `groups` and
 So for example, you'd read `drwxr-x---` as: Owner can read, write, and execute. The group can read and execute. Others (everyone else) have no access.
 *The reason some start with `d` and others start with `-` specifies what you're working in. the `d` stands for directory. If it is not there, it is a file*
 
-Next to this, you'll see something like `root` `root` or `root` `user`. These tell you who the owner is and what group is linked to this file or directory.
+Next to this, you'll see something like `root` `root` or `user` `group`. These tell you who the owner is and what group is linked to this file or directory.
 User, Group, and Other, like permissions, have their own abbreviations. These are: `u` for user, `g` for group, and `o` for other.
 To give one of these a permission you'd use `+` to add or `-` to remove.
 Example of use:
