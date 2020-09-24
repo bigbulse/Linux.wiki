@@ -29,6 +29,7 @@ So for example, you'd read `drwxr-x---` as: Owner can read, write, and execute. 
 Next to this, you'll see something like `root` `root` or `user` `group`. These tell you who the owner is and what group is linked to this file or directory.
 User, Group, and Other, like permissions, have their own abbreviations. These are: `u` for user, `g` for group, and `o` for other.
 To give one of these a permission you'd use `+` to add or `-` to remove.
+
 Example of use:
 >chmod o-r /directory
 
