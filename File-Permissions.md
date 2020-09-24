@@ -1,4 +1,3 @@
-## **Group**
 **Creating New Group**
 >groupadd name
 
