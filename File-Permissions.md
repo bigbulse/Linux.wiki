@@ -5,7 +5,7 @@
 >usermod -aG user
 >>'a' stands for append and 'G' stands for group!
 
-***Group Permissions in a Directory**
+**Group Permissions in a Directory**
 Begin by adding the group to the specified directory 
 >chmod group /directory
 
