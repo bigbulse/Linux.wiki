@@ -1,32 +1,32 @@
-**Display Present Directory**
+### **Display Present Directory**
 > pwd
 
-**Changing Directory**
+### **Changing Directory**
 > cd
 >> Example: cd /home
 >>> A quick way to return home: cd ~
 
-**List files/Directories**
+### **List files/Directories**
 > ls
 
 > ls -a (for all)
 
 > ls -l (for long)
 
-**File Hierachy**
+### **File Hierachy**
 
 Run the command
 >man hier
 
 To read information about file hierachy
 
-**Making a new directory**
+### **Making a new directory**
 >mkdir name
 
 **Opening a file**
 >cat /location
 
-**Locate something within a file**
+### **Locate something within a file**
 >cat /location "search term"
 
 OR
