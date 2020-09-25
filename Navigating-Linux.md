@@ -23,7 +23,7 @@ To read information about file hierachy
 ### **Making a new directory**
 >mkdir name
 
-**Opening a file**
+### **Opening a file**
 >cat /location
 
 ### **Locate something within a file**
