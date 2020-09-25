@@ -1,11 +1,11 @@
-**Creating New Group**
+### **Creating New Group**
 >groupadd name
 
-**Adding Members to Groups**
+### **Adding Members to Groups**
 >usermod -aG user
 >>'a' stands for append and 'G' stands for group!
 
-**Group Permissions in a Directory**
+### **Group Permissions in a Directory**
 Begin by adding the group to the specified directory 
 >chmod group /directory
 
@@ -39,5 +39,5 @@ In this example, we use the `chmod` command to modify the permissions. Then we s
 
 Here, we are adding the permissions of `write` and `read` to the `group`.
 
-**Change File Ownership**
+### **Change File Ownership**
 >chown user /directory/
