@@ -31,10 +31,13 @@ User, Group, and Other, like permissions, have their own abbreviations. These ar
 To give one of these a permission you'd use `+` to add or `-` to remove.
 
 Example of use:
->chmod o-r /directory
+>chmod o-r /directory/
 
 In this example, we use the `chmod` command to modify the permissions. Then we specify what we are doing: removing `read` from `others`. 
 
->chmod g+wr /directory
+>chmod g+wr /directory/
 
 Here, we are adding the permissions of `write` and `read` to the `group`.
+
+**Change File Ownership**
+>chown user /directory/
