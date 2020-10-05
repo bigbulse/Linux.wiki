@@ -1,6 +1,7 @@
 Run the following commands to add new users:
 
 > sudo useradd name
+
 > sudo passwd name
 
 To give them permissions: 
