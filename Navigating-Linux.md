@@ -31,3 +31,7 @@ To read information about file hierachy
 
 OR
 > cat /location | grep "search term"
+
+### IP Address
+> ip addr show
+
