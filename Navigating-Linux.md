@@ -35,3 +35,6 @@ OR
 ### IP Address
 > ip addr show
 
+### Change Hostname
+> hostnamectl set-hostname your-new-hostname
+
