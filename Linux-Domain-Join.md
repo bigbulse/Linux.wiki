@@ -1,5 +1,5 @@
 ## CentOs
-Adding a CentOs machine to the domain!
+Adding a CentOs machine to the domain! (assuming you've already configured network via nmtui)
 1. On the CentOs Machine terminal, enter the following command:
 
 `sudo yum install realmd samba samba-common oddjob oddjob-mkhomedir sssd`
