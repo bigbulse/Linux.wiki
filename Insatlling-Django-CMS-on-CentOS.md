@@ -58,3 +58,5 @@ Run all these to get started:
 `http://<your-Vultr-server-IP>:8000`
 
 `http://<your-Vultr-server-IP>:8000/admin`
+
+[additonal information](https://docs.djangoproject.com/en/dev/intro/tutorial01/#intro-tutorial01)
