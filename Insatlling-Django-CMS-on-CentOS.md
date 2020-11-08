@@ -18,9 +18,6 @@ Now we have to install Pip and virtualenv to be able to use Django
 
 `sudo pip install virtualenv`
 
-Now activate the environment
-
-`source ~/djangoenv/bin/activate`
 
 ## Installing django
 Now that we have those tools set up, we can begin installing Django.
@@ -28,3 +25,7 @@ Now that we have those tools set up, we can begin installing Django.
 First, set up virtual environment
 
 `virtualenv djangoenv`
+
+Now activate the environment
+
+`source ~/djangoenv/bin/activate`
