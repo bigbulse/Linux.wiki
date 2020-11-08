@@ -34,6 +34,11 @@ Now activate the environment
 
 Now that you are in the ssh terminal, `pip install django`
 
+### Allow port 8000
+`sudo firewall-cmd --zone=public --permanent --add-port=8000/tcp`
+
+`sudo firewall-cmd --reload`
+
 ## Testing
 Create directory "prj1":
 `cd ~`
@@ -47,12 +52,12 @@ Run all these to get started:
 
 `python manage.py createsuperuser`
 
+After setting up the admin account, open "settings.py" in the prj1 directory>
+Navigate to "ALLOW_HOSTS" 
+And add `'ip_of_machine', 'localhost', '127.0.0.1`
+
 `python manage.py runserver 0.0.0.0:8000`
 
-### Allow port 8000
-`sudo firewall-cmd --zone=public --permanent --add-port=8000/tcp`
-
-`sudo firewall-cmd --reload`
 
 ### Access webserver
 `http://<your-Vultr-server-IP>:8000`
