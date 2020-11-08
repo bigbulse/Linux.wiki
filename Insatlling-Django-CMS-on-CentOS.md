@@ -29,3 +29,5 @@ First, set up virtual environment
 Now activate the environment
 
 `source ~/djangoenv/bin/activate`
+
+Now that you are in the ssh, `pip install django`
