@@ -46,3 +46,8 @@ Run all these to get started:
 `python manage.py createsuperuser`
 
 `python manage.py runserver 0.0.0.0:8000`
+
+### Allow port 8000
+`sudo firewall-cmd --zone=public --permanent --add-port=8000/tcp`
+
+`sudo firewall-cmd --reload`
