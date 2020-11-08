@@ -6,7 +6,7 @@ You can use the following commands to update.
 
 `sudo yum update -y && sudo reboot`
 
-Now we have to install Pip and virtualenv to be able to use django
+Now we have to install Pip and virtualenv to be able to use Django
 
 ### Install Pip
 `sudo yum install python-devel python-setuptools python-pip`
@@ -16,3 +16,10 @@ Now we have to install Pip and virtualenv to be able to use django
 ### Install virtualenv
 
 `sudo pip install virtualenv`
+
+## Installing django
+Now that we have those tools set up, we can begin installing Django.
+
+First, set up virtual environment
+
+`virtualenv djangoenv`
