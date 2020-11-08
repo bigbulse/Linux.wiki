@@ -51,3 +51,8 @@ Run all these to get started:
 `sudo firewall-cmd --zone=public --permanent --add-port=8000/tcp`
 
 `sudo firewall-cmd --reload`
+
+### Access webserver
+`http://<your-Vultr-server-IP>:8000`
+
+`http://<your-Vultr-server-IP>:8000/admin`
