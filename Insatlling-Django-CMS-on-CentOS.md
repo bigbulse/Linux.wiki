@@ -37,3 +37,12 @@ Create directory "prj1":
 `cd ~`
 
 `django-admin startproject prj1`
+
+Run all these to get started:
+`cd prj1/`
+
+`python manage.py migrate`
+
+`python manage.py createsuperuser`
+
+`python manage.py runserver 0.0.0.0:8000`
