@@ -30,4 +30,4 @@ Now activate the environment
 
 `source ~/djangoenv/bin/activate`
 
-Now that you are in the ssh, `pip install django`
+Now that you are in the ssh terminal, `pip install django`
