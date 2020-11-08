@@ -30,6 +30,8 @@ Now activate the environment
 
 `source ~/djangoenv/bin/activate`
 
+(use `deactivate` to exit)
+
 Now that you are in the ssh terminal, `pip install django`
 
 ## Testing
