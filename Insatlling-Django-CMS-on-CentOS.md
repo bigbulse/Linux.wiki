@@ -31,3 +31,9 @@ Now activate the environment
 `source ~/djangoenv/bin/activate`
 
 Now that you are in the ssh terminal, `pip install django`
+
+## Testing
+Create directory "prj1":
+`cd ~`
+
+`django-admin startproject prj1`
