@@ -6,8 +6,9 @@ Adding a CentOs machine to the domain! (assuming you've already configured netwo
 
 2. After that is all set up, type this command to join the domain!
 
-`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local
-realm list`
+`realm join --user=your-domain-admin-username@yourdomain.local yourdomain.local`
+
+`realm list`
 
 3. Now you should be all set! To check, first log out. Then log back in via ssh on another machine using these credentials:
 
