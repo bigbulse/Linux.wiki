@@ -22,7 +22,7 @@ Run the following commands:
 
 `sudo systemctl start nginx`
 
-## testing
+## Testing
 
 Go to `http://server_domain_name_or_IP/` in your browser
 
