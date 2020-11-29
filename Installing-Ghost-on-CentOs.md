@@ -13,9 +13,11 @@ And to unzip:
 `sudo unzip -d /var/www/ghost ghost-latest.zip`
 
 Change to the Ghost directory:
+
 `cd /var/www/ghost/`
 
 Install Ghost dependence:
+
 `cd /var/www/ghost/`
 
 
