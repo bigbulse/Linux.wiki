@@ -146,6 +146,6 @@ Then restart the service:
 
 `sudo systemctl restart nginx`
 
--
+### For further work refer to the following link:
 [Citation/Refrence](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ghost-on-centos-7)
 
