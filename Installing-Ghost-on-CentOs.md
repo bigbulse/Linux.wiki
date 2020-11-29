@@ -48,8 +48,9 @@ config = {
 
 Output should be similar to this:
 
-> ghost@0.11.7 start /var/www/ghost
-> node index
+ghost@0.11.7 start /var/www/ghost
+
+node index
 
 WARNING: Ghost is attempting to use a direct method to send email.
 It is recommended that you explicitly configure an email service.
