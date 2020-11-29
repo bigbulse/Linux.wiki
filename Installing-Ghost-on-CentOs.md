@@ -53,14 +53,20 @@ ghost@0.11.7 start /var/www/ghost
 node index
 
 WARNING: Ghost is attempting to use a direct method to send email.
+
 It is recommended that you explicitly configure an email service.
+
 Help and documentation can be found at http://support.ghost.org/mail.
 
 Migrations: Creating tables...
 ...
 
 Ghost is running in production...
+
 Your blog is now available on http://your_domain_or_ip_address
+
 Ctrl+C to shut down
+
+
 [Citation/Refrence](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ghost-on-centos-7)
 
