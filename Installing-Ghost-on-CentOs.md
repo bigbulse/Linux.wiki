@@ -31,15 +31,23 @@ Open the file:
 `sudo vi config.js`
 
 Make changes to the file so that it looks similar to this:
+
 ...
 
 config = {
+
     // ### Production
+
     // When running Ghost in the wild, use the production environment
+
     // Configure your URL and mail settings here
+
     production: {
+
         url: 'http://your_domain_or_ip_address',
+
         mail: {},
+
 ...
 
 
