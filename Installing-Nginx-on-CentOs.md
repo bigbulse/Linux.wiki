@@ -37,5 +37,7 @@ Go to `http://server_domain_name_or_IP/` in your browser
 ### Nginx Global Configuration
 `/etc/nginx/nginx.conf`
 
+# Hyper Link to Ghost guide: 
+
 [Citation/Refrence ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-7)
 
