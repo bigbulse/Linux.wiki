@@ -27,4 +27,15 @@ Run the following commands:
 
 Go to `http://server_domain_name_or_IP/` in your browser
 
+## File System 
+### Default Server Root
+`/usr/share/nginx/html`
+
+### Server Block Configuration
+`/etc/nginx/conf.d`
+
+### Nginx Global Configuration
+`/etc/nginx/nginx.conf`
+
 [Citation/Refrence ](https://www.digitalocean.com/community/tutorials/how-to-install-nginx-on-centos-7)
+
