@@ -1,5 +1,6 @@
 # Downloading/Installing Ghost
 Run the following commands:
+
 `wget https://ghost.org/zip/ghost-latest.zip`
 
 `sudo yum update -y`
