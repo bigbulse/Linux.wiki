@@ -19,7 +19,7 @@ Change to the Ghost directory:
 
 Install Ghost dependence:
 
-`cd /var/www/ghost/`
+`sudo npm install --production`
 
 ## Configuration
 Copy example config located at `/var/www/ghost/config.js`:
