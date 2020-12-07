@@ -7,8 +7,6 @@ Run the following commands:
 
 `sudo yum install unzip -y`
 
-`sudo yum install npm`
-
 
 And to unzip:
 
