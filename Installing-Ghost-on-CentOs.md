@@ -30,6 +30,10 @@ And then test:
 
 `cd blog.example.com`
 
+### Install Ghost
+
+`Ghost install`
+
 
 ## Configuration
 Create the config 
