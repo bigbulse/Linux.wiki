@@ -13,6 +13,8 @@ Install nodejs:
 
 `sudo yum install -y nodejs`
 
+Run `node -v` and make sure the version is above 10.
+
 Run the following commands:
 
 `sudo yum install npm`
