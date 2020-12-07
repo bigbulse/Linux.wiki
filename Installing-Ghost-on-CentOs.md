@@ -3,6 +3,8 @@ You must have [mysql](https://computingforgeeks.com/how-to-install-mysql-8-0-on-
 
 Run the following commands:
 
+`sudo yum install dnf`
+
 `sudo yum install npm`
 
 `sudo useradd ghostadmin`
