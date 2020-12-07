@@ -1,5 +1,7 @@
 # Downloading/Installing Ghost
 You must have [mysql](https://computingforgeeks.com/how-to-install-mysql-8-0-on-rhel-8/) installed first 
+[Link 2](https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-centos-7)
+[Link 3](https://dev.mysql.com/downloads/repo/yum/)
 
 Install nodejs:
 
