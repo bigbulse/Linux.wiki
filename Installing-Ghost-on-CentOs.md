@@ -5,7 +5,13 @@ Install nodejs:
 
 `sudo yum install dnf`
 
-`sudo dnf -y install @nodejs`
+`curl -sL https://rpm.nodesource.com/setup_10.x | bash -`
+
+`sudo yum clean all && sudo yum makecache fast`
+
+`sudo yum install -y gcc-c++ make`
+
+`sudo yum install -y nodejs`
 
 Run the following commands:
 
