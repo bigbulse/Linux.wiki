@@ -48,7 +48,7 @@ And then test:
 
 ### Install Ghost
 
-`ghost install`
+`ghost install local`
 
 
 ## Configuration
