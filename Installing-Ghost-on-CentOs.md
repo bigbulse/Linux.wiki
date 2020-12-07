@@ -1,4 +1,6 @@
 # Downloading/Installing Ghost
+You must have [mysql](https://computingforgeeks.com/how-to-install-mysql-8-0-on-rhel-8/) installed first 
+
 Run the following commands:
 
 `sudo yum install npm`
