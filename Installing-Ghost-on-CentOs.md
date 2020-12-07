@@ -32,7 +32,7 @@ And then test:
 
 ### Install Ghost
 
-`Ghost install`
+`ghost install`
 
 
 ## Configuration
