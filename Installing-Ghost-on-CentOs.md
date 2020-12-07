@@ -22,7 +22,7 @@ Install Ghost dependence:
 `sudo npm install --production`
 
 ## Configuration
-Copy example config located at `/var/www/ghost/config.js`:
+Create the config 
 
 `sudo cp config.example.js config.js`
 
