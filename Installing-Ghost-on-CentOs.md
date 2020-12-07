@@ -15,6 +15,21 @@ And then test:
 
 `which ghost`
 
+### Create Ghost directory
+`sudo mkdir -p /var/www/ghost`
+
+`sudo chown ghostadmin:ghostadmin /var/www/ghost`
+
+`sudo chmod 775 /var/www/ghost`
+
+`sudo su - ghostadmin`
+
+`cd /var/www/ghost`
+
+`mkdir blog.example.com`
+
+`cd blog.example.com`
+
 
 ## Configuration
 Create the config 
