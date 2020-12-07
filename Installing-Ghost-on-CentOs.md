@@ -1,28 +1,20 @@
 # Downloading/Installing Ghost
 Run the following commands:
 
-`wget https://ghost.org/zip/ghost-latest.zip`
-
-`sudo yum update -y`
-
-`sudo yum install unzip -y`
-
 `sudo yum install npm`
 
+`sudo useradd ghostadmin`
 
-And to unzip:
+`sudo passwd ghostadmin`
 
-`sudo mkdir /var/www`
+`sudo usermod -aG wheel ghostadmin`
 
-`sudo unzip -d /var/www/ghost ghost-latest.zip`
+`sudo npm i -g ghost-cli`
 
-Change to the Ghost directory:
+And then test:
 
-`cd /var/www/ghost/`
+`which ghost`
 
-Install Ghost dependence:
-
-`sudo npm install --production`
 
 ## Configuration
 Create the config 
