@@ -17,7 +17,7 @@ network:
 
    dhcp4: true
 
- version: 2
+  version: 2
 
 You can modify it like this:
 
