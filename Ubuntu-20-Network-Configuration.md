@@ -34,6 +34,7 @@ You can modify it like this:
 
  > nameservers:
       search: [blaise.local]
+
       addresses: [10.0.5.5]
 
  version: 2
