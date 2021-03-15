@@ -1,5 +1,6 @@
-### Private Key
-`openssl genrsa 2048 | openssl pkcs8 -topk8 -inform PEM -out rsa_key.p8`
+Navigate to /home/usr/.ssh/ or create it and make sure you own it!
 
-### Public key
-`openssl rsa -in rsa_key.p8 -pubout -out rsa_key.pub`
+Then run this command as **USER**!
+Do **NOT** run it as root or sudo
+
+`ssh-keygen -t rsa -C "user_name_here"`
