@@ -44,6 +44,7 @@ I will show you an example. Here is how you would download docker.
 `sudo nano inventory.txt`
 
 [docker]
+
 ansible1
 
 `ansible-playbook -i inventory.txt roles/docker.yml`
