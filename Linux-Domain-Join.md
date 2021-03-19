@@ -21,3 +21,5 @@ Then check it with
 `name@domain.local@CentOs-machine-name`
 
 4. After a successful log in, you can run `whoami` and `pwd` to double check
+
+5. Add Domain Admins to Linux by navigating to the file `/etc/sudoers`, then add this line `%DomainName\\Domain\ Admins  ALL=(ALL) ALL `
