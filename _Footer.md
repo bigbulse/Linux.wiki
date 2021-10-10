@@ -1,1 +1,0 @@
-![](https://www.nutanix.com/content/dam/nutanix/logos/with-padding/logo_centos.png)
